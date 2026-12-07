@@ -17,7 +17,7 @@ Some important data validation checks you should always perform on your data are
 
 ## Data Validation in Excel
 
-We'll use the tidy version of the Women of Color Congress dataset to practice a few different different data validation tools in Excel.
+We'll use the tidy version of the Women of Color Congress dataset to practice a few different data validation tools in Excel.
 
 Demo dataset: [2021_workshop-tidy-data_demo_woc-congress_clean.xlsx](https://raw.githubusercontent.com/ucdavisdatalab/workshop_keeping_data_tidy/main/data/2021_workshop_tidy-data_demo_woc-congress_clean.xlsx)
 
@@ -36,11 +36,11 @@ Try the following in the demo dataset:
 *Code* validation:
 
 * The "Filter" tool under the Data ribbon is a helpful tool for inspecting the levels of a variable. Highlight the header row and select filter to see a dropdown of the unique entries within each column. This can be helpful for identifying misspellings or typos, particularly in small datasets.
-* A robust approach is to develop a data dictionary with a restricted vocabulary list that you can use with Excel's data validation tools. A quick way to do this is to create a new tab that contains lists for all the levels of your variables. Once created, highlight the column of interest in the spreadsheet and select to allow a "list" on the Data Validation-Settings. In the Source field, highlight the list (excluding the header) on your dictionary tab. Add input messages and error alerts as appropraite to help those performing your data entry.
+* A robust approach is to develop a data dictionary with a restricted vocabulary list that you can use with Excel's data validation tools. A quick way to do this is to create a new tab that contains lists for all the levels of your variables. Once created, highlight the column of interest in the spreadsheet and select to allow a "list" on the Data Validation-Settings. In the Source field, highlight the list (excluding the header) on your dictionary tab. Add input messages and error alerts as appropriate to help those performing your data entry.
 
 *Conditional Formatting*:
 
-* You can also create rules using Conditional Fomatting, under the Styles group on the Home tab, to quickly highlight all appearances of a specific string within cells. To implement, create a new rule to "format only cells with specific text" "containing" and enter your string of interest.
+* You can also create rules using Conditional Formatting, under the Styles group on the Home tab, to quickly highlight all appearances of a specific string within cells. To implement, create a new rule to "format only cells with specific text" "containing" and enter your string of interest.
 
 ### Practice!
 
