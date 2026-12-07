@@ -4,7 +4,7 @@
 
 Before we begin entering and organizing our data in spreadsheets, we consider the paths our data takes as it moves through our data-driven project as a whole. Where does our data come from? Where is going, what are we going to do with it? Who is it ultimately for? Data scientists call this process the **"data lifecycle"**.
 
-![](/images/usgs_data_lifecycle.png)
+![](/images/usgs_data_lifecycle.png){fig-alt="Diagram of the data lifecycle: Plan, Acquire, Process, Analyze, Preserve, and Publish/Share in a row, with arrows for Describe, Manage quality, and Backup and secure running under all of them."}
 *Note: There are many different versions of the data lifecycle, but we particularly like those of the [US Geological Survey](https://pubs.usgs.gov/of/2013/1265/pdf/of2013-1265.pdf) and [DataOne](https://old.dataone.org/data-life-cycle). Our data cycle steps below are based on both of those sources*  (Image Source: [USGS](https://pubs.usgs.gov/of/2013/1265/pdf/of2013-1265.pdf))
 
 The steps of the data cycle:
