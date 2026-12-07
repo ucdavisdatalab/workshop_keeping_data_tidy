@@ -18,9 +18,9 @@ The steps of the data cycle:
 
 The following processes occur throughout the data lifecycle:
 
-  * **Describe **: document sources of data, keep records of analysis or processing throughout all steps, record keys to codes and dataset-specific variables, and log history of dataset use.
-  * **Manage quality **: follow best practices at all steps to ensure quality, transparency and reproducibility throughout the data process.
-  * **Backup and secure ** : back-up and secure data in reliable, accessible storage locations at all steps of the process
+  * **Describe**: document sources of data, keep records of analysis or processing throughout all steps, record keys to codes and dataset-specific variables, and log history of dataset use.
+  * **Manage quality**: follow best practices at all steps to ensure quality, transparency and reproducibility throughout the data process.
+  * **Backup and secure**: back-up and secure data in reliable, accessible storage locations at all steps of the process
 
 When working with Excel, many of us are often at "Acquire" and "Process" stages of this lifecycle.
 In this workshop, we will illustrate best practices that will help with first-time data entry (**Acquire**), data validation, cleaning and filtering (**Process**) as well as discuss formats and version control that will help with preserving data for reuse and accessibility (**Preserve**).
