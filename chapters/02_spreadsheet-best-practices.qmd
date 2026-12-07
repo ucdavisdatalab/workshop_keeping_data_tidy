@@ -1,0 +1,163 @@
+# Spreadsheet Best Practices
+
+In this section, we list some of the best practices to follow when entering and arranging data in Excel. These quick tips will help with data analysis and interpretation down the line, making your data more shareable and reproducible.
+
+The data for the examples comprises historical data on women of color in the U.S. Congress, and the "dirty" version shown can be accessed [here](https://raw.githubusercontent.com/ucdavisdatalab/workshop_keeping_data_tidy/main/data/2021_workshop_tidy-data_woc-congress_messy.xlsx).
+
+## 1. Keep variables in columns, observations in rows. {#one .unnumbered}
+
+In a spreadsheet (or data stored in a tabular format), the smallest "unit of measurement" is a **cell**, such as cell A1. It is best practice to place your variables in columns, and separate observations in rows. In this "coordinate" format, all cells represent the intersection of an observation and a variable (i.e. the value of that variable for that observation).
+
+**Why do this?**  This is consistent with the format of many other data processors, such as more formal, SQL-based relational databases and the ["tidy" format](https://r4ds.had.co.nz/tidy-data.html) that facilitates programatic analysis in languages like R or Python. For more on this, see [#2](#two).
+
+**Examples**:
+
+![](/images/tip1_example.png)
+
+## 2. Stick to one datatype per variable/column. {#two .unnumbered}
+
+With your variables in columns, it is best to stick to one datatype per variable. A **datatype** defines what kind of data is being stored, such as numerical data, integers, text or character strings, or dates, for example. As you define your variable columns (as in #1), ask yourself: *What would the data type for this column be?* For example, date_of_birth would be a date, distance_km would be a number, question10_response may be a character string of text.
+
+Considering that the cell is the smallest "unit of measurement", each cell in the variable column should ideally be of the same type, and should contain only that type. If you find that some of your cells have multiple types within them, it may be worth creating a new variable/column to store and differentiate this data, such as a "unit" column, or a "notes" column (see [#3](#three)).
+
+Lastly, make sure that you aren't inadverently storing multiple "units" of information in one cell, even if they are the same type (e.g. numbers). Some common examples are including birth and death dates (a range) in one cell, or latitude and longitude in the same cell in a column.
+
+**Why do this?**  This will facilitate analyses down the line. Have you ever tried to sort a column in Excel and gotten the annoying error that asks you to "sort everything that looks like a number like a number"? This will helo avoid this issue, but will also allow you to accurately use functions like sort, calculate sums, averages, and run analyses on variables as separate units, without having your data be "polluted" by excess information.
+Further, if you end up programmatically analyzing your data using languages (like R or Python) or other data processing software, you may lose data that does not match the type exported, or experience errors where these mismatched types are converted into new values or into NAs.
+
+**Examples**:
+
+![](/images/tip2_example.png)
+
+## 3. Add notes and comments in separate columns. {#three .unnumbered}
+
+Given that we should enter one data unit / type into our columns (above), a common follow up is: *What about notes, though?* Of course, it's important to include notes, comments, and disclaimers about samples or observations. However, including these directly in your cells along with data points will lead to problems downstream in analysis. As a solution, create a new column called "notes" or "comments". If you'd like to restrict notes to certain variables, you can have multiple notes columns, and include the specific variable they refer to in their column names.
+
+It's best to avoid
+
+  * adding notes directly in cells with your data points
+    * This includes asterisks, or "see notes" notes!
+  * using the hovering comments function found in "Review"
+    * This will be lost outside of Excel (see below about non-proprietary formats)
+    * They're also difficult to find without hovering over cells
+  * using color-coding to highlight issues or questionable cells
+    * see [#4](#four)
+
+**Why do this?** As in [#2](#two), this avoids multiple types in cells that can muck up downstream analysis or imports into programming languages or other software. For instance, your computer doesn't understand that "Alaska (note: pre-statehood)" is the same as "Alaska" in terms of analysis. By keeping notes separate, you keep variables "atomized" and organized into the smallest units of information, helping your collaborators (including future you!) find information easier.
+
+**Examples**:
+
+![](/images/tip3_example.png)
+
+## 4. Code information explicitly in cells rather than in formatting. {#four .unnumbered}
+
+While using color codes, bold and italics to indicate information about data points is tempting, it is best to avoid actually coding information in formatting. Instead of using color codes, "hard code" this information explicitly in its own column. Note that it is OK to use color codes to help draw your eye, visually sort your data, or flag values, but it's critical that the information in color codes is also hard-coded into an actual cell.
+
+**Why do this?**  Data included in these formatting is not made explicit (i.e. is not stored in a cell, in a recognizeable data type). These data will thus be hard to analyze (how do you search for or sort by a color?). Further, formatting is Excel- or spreadsheet-specific and will be lost when exported to other programs (see [#8](#eight).
+
+**Examples**:
+
+![](/images/tip4_example.png)
+
+## 5. Be consistent with variable codes, formats, and units. {.unnumbered}
+
+Often, variable levels or categories may be very long, and during data entry, you may want to use abbreviations or shorthand to make data entry easier. This is fine! But if you choose to use codes, make sure to do two things:
+
+  1. be consistent, using the same codes and formats across the entire column and all your associated datasets; and
+  2. record the full code names in your data documentation (often referred to as **metadata**, your data about your data). *(To learn more about metadata, see [our associated workshop](01_introduction.qmd#readme_workshop).)*
+
+For numerical measurements, also be sure to keep units consistent. Is your latitude / longitude entered in minutes/seconds format or in decimal format? Are your weights entered in pounds or kilograms, distance in miles or kilometers? It can help to include the unit in the column name, so you know to enter data in the correct units.
+
+**Why do this?**  Consistent codes within variables/columns will make downstream analysis, such as trying to sort or summarize data based on levels of a variable, easier. Keeping variable names (i.e. your column names, the top row of your spreadsheet) consistent across datasets or spreadsheets will make joining these datasets together straightforward in future analyses. All of this will improve the interpretability of your data for collaborators and your future self, increasing transparency and reproducibility.
+
+**Examples**:
+
+![](/images/tip5_example.png)
+
+## 6. Store one dataset per file. {.unnumbered}
+Avoid "stacking" multiple datasets (i.e. observations with different variable or column names) within one spreadsheet. This also confuses the computer / Excel, which considers one row an observation and one column a variable (see [#1](#one)). Move these separate tables or datasets to their own file, or combine them using more columns or rows.
+
+While Excel allows you to use different tabs within one Excel document, it is best to save separate datasets as separate files. It's okay to use a new tab as a sandbox for exploratory analyses, but ultimately, if you want to save data for future use, save it in a new, separate file.
+
+*Why do this?* The datasets hidden in separate tabs aren't easily searchable in your folder directory, and may make it hard for collaborators or your future self to find this data. Further, non-proprietary formats, which are better for storage, sharing and analysis in programming languages, do not support multiple sheets per file (see [#8](#eight)).
+
+## 7. Keep your data "raw". {.unnumbered}
+
+Always, always, always save a copy of the original ("raw") version of your data.  Adding "original" or "raw" as a suffix to the filename can be helpful for you to remember the origin of the file.  If data cleaning is necessary, save a new version (you can add the suffix "raw_cleaned" to the filename).  Avoid doing any analyses or further processing in these versions. Instead, create a new file to do these further processing or analysis steps (you can call it "processed" or "analyzed").
+
+Pro tip: if you're working in a spreadsheet program like Excel, make your origin/raw data read only. This forces future you, or any collaborators, to have to make a copy in order to edit it.
+
+**How to make a file read-only in Excel 2016+**:
+
+> Go to "Review" tab, and select "Always Open Read Only".
+
+![](/images/read_only_excel.png)
+
+Your file should always prompt the next user to open read-only from here on out. If you would like to fully restrict your file, you can protect it with a Password (Restrict Permission).
+
+**Why do this?** This will help you preserve your data as intended, and avoid any accidental formula edits, pull-downs, or unintended changes that cause the original data to be corrupted or lost.
+
+## 8. Save your files in a non-proprietary format. {#eight .unnumbered}
+
+As great as Excel is, it is Microsoft's proprietary software that does not translate to long-term data storage or cannot be read by many other data management / database systems or programming languages. For longevity of your data, store your data in a non-proprietary ("open") format, such as:
+
+* **.csv**: comma-separated values. Cells in columns are separated by commas across the rows. Good for most quantitative uses, may be problematic for text data with full sentences and strings that include punctuation like commas.
+* **.tsv**: tab-separated values. Similar to .csv, but cells are separted by tabs. A better alternative for data types that include commas and other punctuation.
+
+**Why do this?** Have you ever tried opening a .xlsx file in a text editor? It looks something like this:
+
+![](/images/xlsx_text_editor.png){width=384px height=260px}
+
+All of your data is obscured this way!
+These files are not accessible to many other data processors and managers, nor are they easily importable into programming languages like R for downstream analysis. While you might currently have access to Excel, you may lose access in the future, or may have collaborators without access to the software. Using non-proprietary formats increases the longevity and access to your data. In fact, many field-specific and governmental data archives are requiring data to be deposited in non-proprietary formats. Further, these "open" formats work better with version control softwares, like git (see next, [#9](#nine)).
+
+## 9. Control your versions (or they will control you!) {#nine .unnumbered}
+
+As your project continues, you will likely collect data multiple times, add data, and end up formatting and processing your data in many ways. In addition to keeping your data raw, you should keep the different iterations of your dataset, or versions, delineated. This process of storing multiple versions or iterations of a file is called **version control**.
+
+One of the simplest ways to implement version control is to have a naming system, where you add some information about your new file, be it the date or additions, to the name of the file, along with the date it was saved. This "by hand" method can work well for some users' needs, but it can also become messy and difficult to navigate, as seen here:
+
+![](http://www.phdcomics.com/comics/archive/phd052810s.gif)
+
+Consistently using the same naming scheme can help you manually track your versions, and avoid later headaches when you can't remember which document you should be working on - "final final" or "final v2"???
+
+### How to name your files
+
+Filenames should be both human and machine readable, and play well with default ordering. Most importantly your naming scheme should be easy for you and your collaborators to remember and implement consistently.
+
+**Human readable filenames** contain useful information regarding the file content that can help you identify the file you want without having to open it. The origin date and/or provenance of the file, study system or author name, brief "slug" description of what was performed on the data, and the date the file was processed can all be useful to include in the filename. Starting the filename with something numeric (i.e., the dates) will harness default ordering to display your files in a logical order on your machine (example, 2021-02-08_workshop_tidy-data or 01_workshop_tidy-data, vs tidy-data_workshop_2_08_2021). For dates, use ISO 8601 standard (YYY-MM-DD) to ensure chronological ordering and make it easier to share files with international collaborators. Similarly, for numbers make sure to "left pad" them (01 vs 1).
+
+**Machine readable filenames** are structured so it's easy for your computer to search for the files later and for other software programs to import the files successfully. To facilitate this avoid spaces, punctuation, and accented characters in your filenames.
+
+Decide whether to consistently use dashes (this-is-my-awesome-file), underscores (this_is_my_awesome_file), or camelcase (ThisIsMyAwesomeFile). Do not rely on case sensitivity for your naming scheme (thisismyAWESOMEfile and THISISmyawesomefile are two different files). We prefer dashes or underscores (or a pre-determined combination of the two) because it helps the filename to be easily human readable. It also allows us to programmatically recover metadata from the filenames (i.e., using regex or scripting in a program like R or Python). For example, you can use underscores to delimit units of meta-data, and hyphens to delimit words (this-is-my_awesome-file or 2021-02-08_workshop_tidy-data).
+
+For similar data files, or versions, you can use 'globbing' to make it easier for you and your computer to find relevant files (e.g., 2021_workshop_tidy-data.Rmd, 2021_workshop_text-mining-NLP.Rmd, and 2021_workshop_intro-Python.Rmd can all be quickly found together becuase they contain the prefix of "2021_workshop").
+
+Regardless of what scheme you pick, stay consistent and it will make your work much easier!
+
+### Version control software can do it for you
+
+If manual version control works for you, great! As you start working on larger and more complex projects, particularly ones with multiple collaborators, it's worth exploring a programmatic version control approcah - using software that can track your versions (and what's changed within them). This can faciliate your ability to collaborate with others and quickly revert to past versions or incorporate changes from multiple versions into one primary document. **Git** is a popular free version control software, which you can learn more about how to use in [DataLab's upcoming workshops](04_additional-resources.qmd#resources).
+
+## 10. Document your data. {.unnumbered}
+
+Lastly, [as mentioned](01_introduction.qmd#datalifecycle), it is important to describe and document all the decisions you make with your dataset. This data about your data is called **metadata**.
+
+From the above tips, you'd want to document details about your:
+
+* Column names within a dataset
+  * What do they stand for?
+  * What data type should they be?
+  * What is their source? Can these data be shared?
+* Variable codes within columns
+  * What do the abbreviations in your columns stand for?
+  * What are the acceptable values for a variable? How many levels are there?
+  * How are missing data indicated?
+* Datasets
+  * How do datasets, if there are more than one, relate to one another?
+  * Which are the "original" or "raw" data files? Which have been processed or cleaned, and if so, how?
+  * What code or filters did you use?
+
+The answers to these questions can be stored in a `README.txt` file that follows along in your folder directory, acting as a "buddy" to your datasets, code, and the files it describes. No dataset should go alone without an accompanying README or documentation!
+
+For more information about metadata and data documentation, we will be holding [another virtual workshop in March on this topic](https://datalab.ucdavis.edu/eventscalendar/readme-write-me/) (registration for Zoom link required).

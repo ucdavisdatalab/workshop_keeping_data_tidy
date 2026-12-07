@@ -1,0 +1,30 @@
+# Introduction
+
+## Before Excel: The Data Lifecycle {#datalifecycle}
+
+Before we begin entering and organizing our data in spreadsheets, we consider the paths our data takes as it moves through our data-driven project as a whole. Where does our data come from? Where is going, what are we going to do with it? Who is it ultimately for? Data scientists call this process the **"data lifecycle"**.
+
+![](/images/usgs_data_lifecycle.png)
+*Note: There are many different versions of the data lifecycle, but we particularly like those of the [US Geological Survey](https://pubs.usgs.gov/of/2013/1265/pdf/of2013-1265.pdf) and [DataOne](https://old.dataone.org/data-life-cycle). Our data cycle steps below are based on both of those sources*  (Image Source: [USGS](https://pubs.usgs.gov/of/2013/1265/pdf/of2013-1265.pdf))
+
+The steps of the data cycle:
+
+  * **Plan**: plan what data will be collected, how it will be processed, analyzed and stored throughout the project
+  * **Acquire**: collect data, through measurement tools and observations, (i.e. survey instruments, interview transcripts, GPS location loggers, molecular sequencing assays, behavioral observations, etc.) and enter the data in digital form
+  * **Process**: process data to assure quality, clean and format the data for downstream analyses and storage
+  * **Analyze**: explore and interpret patterns in data, summarize and visualize results, test hypotheses using statistics, and report conclusions
+  * **Preserve**: store data in secure way and in formats that ensure long-term accessibility and reuse
+  * **Publish/Share**: distribute data through peer-reviewed publications or submitted reports, and archive data in field-appropriate data depositories/archives for future access and analysis.
+
+The following processes occur throughout the data lifecycle:
+
+  * **Describe **: document sources of data, keep records of analysis or processing throughout all steps, record keys to codes and dataset-specific variables, and log history of dataset use.
+  * **Manage quality **: follow best practices at all steps to ensure quality, transparency and reproducibility throughout the data process.
+  * **Backup and secure ** : back-up and secure data in reliable, accessible storage locations at all steps of the process
+
+When working with Excel, many of us are often at "Acquire" and "Process" stages of this lifecycle.
+In this workshop, we will illustrate best practices that will help with first-time data entry (**Acquire**), data validation, cleaning and filtering (**Process**) as well as discuss formats and version control that will help with preserving data for reuse and accessibility (**Preserve**).
+
+### Interested in documenting your data? {#readme_workshop}
+
+In an upcoming workshop (March 4th, 2021), we will be discussing metadata and documentation for data-driven projects. This workshop will delve more into the **Describe** process at all steps. (See [here](https://datalab.ucdavis.edu/eventscalendar/readme-write-me/) for more information.)

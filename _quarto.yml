@@ -1,0 +1,66 @@
+project:
+  type: book
+  render:  # only render index.qmd and .qmd files in chapters/
+    - "index.qmd"
+    - "chapters/*.qmd"
+  execute-dir: project  # working directory is always root of project
+  output-dir: "_build/"
+
+book:
+  # Metadata (fill this in):
+  author:
+    - "Pamela Reynolds"
+    - "Victoria Farrar"
+  title: "Excelling with Excel: Keeping Your Data Tidy"
+  description: "Reader for the Excelling with Excel: Keeping Your Data Tidy workshop."
+  repo-url: "https://github.com/ucdavisdatalab/workshop_keeping_data_tidy"
+  site-url: "https://ucdavisdatalab.github.io/workshop_keeping_data_tidy"
+  chapters:
+    - "index.qmd"
+    - "chapters/01_introduction.qmd"
+    - "chapters/02_spreadsheet-best-practices.qmd"
+    - "chapters/03_principles-to-practice.qmd"
+    - "chapters/04_additional-resources.qmd"
+
+  # Formatting (be careful about changing these):
+  date: now
+  repo-actions: [issue, source]
+  open-graph: true
+  twitter-card: true
+  favicon: "/images/logos/datalab-logo_square_150x150.png"
+  image: "/images/logos/datalab-logo_opengraph_1200x630.png"
+  image-alt: "The logo of the UC Davis DataLab."
+  sidebar:
+    logo: "/images/logos/datalab-logo-full-color-rgb.png"
+    logo-alt: "The logo of the UC Davis DataLab."
+    logo-href: "https://datalab.ucdavis.edu/"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    include-in-header:
+      - text: |
+          <style>
+          .callout.callout-style-default .callout-body {
+            padding: 0 1.5rem 0;
+          }
+          .cell-output-stdout {
+            overflow-y: scroll;
+            max-height: 30rem;
+            margin-bottom: 0.75rem;
+          }
+          #quarto-sidebar a.text-start {
+            margin-top: 1rem;
+            font-weight: bold;
+          }
+          </style>
+  # Uncomment to also generate a PDF:
+  # pdf: default
+
+# Uncomment to use BibTeX or BibLaTeX references:
+# bibliography: references.bib
+
+# Cache computations from each chapter:
+execute:
+  freeze: auto
