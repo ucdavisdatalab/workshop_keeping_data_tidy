@@ -12,7 +12,7 @@ In a spreadsheet (or data stored in a tabular format), the smallest "unit of mea
 
 **Examples**:
 
-![](/images/tip1_example.png)
+![](/images/tip1_example.png){fig-alt="Two spreadsheets of senators. Not great: each senator is a block of cells spread across rows and columns. Better: one row per senator, with columns for name, state, dates of service, ethnicity, and party."}
 
 ## 2. Stick to one datatype per variable/column. {#two .unnumbered}
 
@@ -27,7 +27,7 @@ Further, if you end up programmatically analyzing your data using languages (lik
 
 **Examples**:
 
-![](/images/tip2_example.png)
+![](/images/tip2_example.png){fig-alt="Two spreadsheets. Not great: full names in one column and dates of service mixing years with text like 2011-present. Better: separate last and first name columns, and separate begin and end date columns that only hold years."}
 
 ## 3. Add notes and comments in separate columns. {#three .unnumbered}
 
@@ -47,7 +47,7 @@ It's best to avoid
 
 **Examples**:
 
-![](/images/tip3_example.png)
+![](/images/tip3_example.png){fig-alt="Two spreadsheets. Not great: a state cell reads PR (note: non-voting member). Better: the state cell reads PR and a new Notes column holds non-voting member."}
 
 ## 4. Code information explicitly in cells rather than in formatting. {#four .unnumbered}
 
@@ -57,7 +57,7 @@ While using color codes, bold and italics to indicate information about data poi
 
 **Examples**:
 
-![](/images/tip4_example.png)
+![](/images/tip4_example.png){fig-alt="Two spreadsheets. Not great: state cells are colored pink or blue with no explanation. Better: a Party column holds R or D for each row."}
 
 ## 5. Be consistent with variable codes, formats, and units. {.unnumbered}
 
@@ -72,7 +72,7 @@ For numerical measurements, also be sure to keep units consistent. Is your latit
 
 **Examples**:
 
-![](/images/tip5_example.png)
+![](/images/tip5_example.png){fig-alt="Two spreadsheets. Not great: names are entered in different orders and the same ethnicity is written as African American, African-American, and Black. Better: every name is Last, First and one label is used for each category."}
 
 ## 6. Store one dataset per file. {.unnumbered}
 
@@ -92,7 +92,7 @@ Pro tip: if you're working in a spreadsheet program like Excel, make your origin
 
 > Go to "Review" tab, and select "Always Open Read Only".
 
-![](/images/read_only_excel.png)
+![](/images/read_only_excel.png){fig-alt="The Review tab of the Excel ribbon, with the Always Open Read-Only button circled."}
 
 Your file should always prompt the next user to open read-only from here on out. If you would like to fully restrict your file, you can protect it with a Password (Restrict Permission).
 
@@ -107,7 +107,7 @@ As great as Excel is, it is Microsoft's proprietary software that does not trans
 
 **Why do this?** Have you ever tried opening a .xlsx file in a text editor? It looks something like this:
 
-![](/images/xlsx_text_editor.png){width=384px height=260px}
+![](/images/xlsx_text_editor.png){width=384px height=260px fig-alt="An .xlsx file opened in a text editor, showing rows of hexadecimal numbers instead of readable data."}
 
 All of your data is obscured this way!
 These files are not accessible to many other data processors and managers, nor are they easily importable into programming languages like R for downstream analysis. While you might currently have access to Excel, you may lose access in the future, or may have collaborators without access to the software. Using non-proprietary formats increases the longevity and access to your data. In fact, many field-specific and governmental data archives are requiring data to be deposited in non-proprietary formats. Further, these "open" formats work better with version control softwares, like git (see next, [#9](#nine)).
@@ -118,7 +118,7 @@ As your project continues, you will likely collect data multiple times, add data
 
 One of the simplest ways to implement version control is to have a naming system, where you add some information about your new file, be it the date or additions, to the name of the file, along with the date it was saved. This "by hand" method can work well for some users' needs, but it can also become messy and difficult to navigate, as seen here:
 
-![](http://www.phdcomics.com/comics/archive/phd052810s.gif)
+![](http://www.phdcomics.com/comics/archive/phd052810s.gif){fig-alt="PhD Comics strip showing one document saved again and again under longer and longer names, starting with FINAL.doc."}
 
 Consistently using the same naming scheme can help you manually track your versions, and avoid later headaches when you can't remember which document you should be working on - "final final" or "final v2"???
 
