@@ -8,7 +8,7 @@ The data for the examples comprises historical data on women of color in the U.S
 
 In a spreadsheet (or data stored in a tabular format), the smallest "unit of measurement" is a **cell**, such as cell A1. It is best practice to place your variables in columns, and separate observations in rows. In this "coordinate" format, all cells represent the intersection of an observation and a variable (i.e. the value of that variable for that observation).
 
-**Why do this?**  This is consistent with the format of many other data processors, such as more formal, SQL-based relational databases and the ["tidy" format](https://r4ds.had.co.nz/tidy-data.html) that facilitates programmatic analysis in languages like R or Python. For more on this, see [#2](#two).
+**Why do this?**  This is consistent with the format of many other data processors, such as more formal, SQL-based relational databases and the ["tidy" format](https://r4ds.hadley.nz/data-tidy.html) that facilitates programmatic analysis in languages like R or Python. For more on this, see [#2](#two).
 
 **Examples**:
 
@@ -138,7 +138,7 @@ Regardless of what scheme you pick, stay consistent and it will make your work m
 
 ### Version control software can do it for you
 
-If manual version control works for you, great! As you start working on larger and more complex projects, particularly ones with multiple collaborators, it's worth exploring a programmatic version control approach - using software that can track your versions (and what's changed within them). This can facilitate your ability to collaborate with others and quickly revert to past versions or incorporate changes from multiple versions into one primary document. **Git** is a popular free version control software, which you can learn more about how to use in [DataLab's upcoming workshops](04_additional-resources.qmd#resources).
+If manual version control works for you, great! As you start working on larger and more complex projects, particularly ones with multiple collaborators, it's worth exploring a programmatic version control approach - using software that can track your versions (and what's changed within them). This can facilitate your ability to collaborate with others and quickly revert to past versions or incorporate changes from multiple versions into one primary document. **Git** is a popular free version control software, which you can learn more about how to use in [DataLab's workshops](04_additional-resources.qmd#resources).
 
 ## 10. Document your data. {.unnumbered}
 
@@ -161,4 +161,4 @@ From the above tips, you'd want to document details about your:
 
 The answers to these questions can be stored in a `README.txt` file that follows along in your folder directory, acting as a "buddy" to your datasets, code, and the files it describes. No dataset should go alone without an accompanying README or documentation!
 
-For more information about metadata and data documentation, we will be holding [another virtual workshop in March on this topic](https://datalab.ucdavis.edu/eventscalendar/readme-write-me/) (registration for Zoom link required).
+For more information about metadata and data documentation, see the reader for DataLab's [README, Write Me!](https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/) workshop.
