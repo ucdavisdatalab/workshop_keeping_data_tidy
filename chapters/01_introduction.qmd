@@ -27,4 +27,4 @@ In this workshop, we will illustrate best practices that will help with first-ti
 
 ### Interested in documenting your data? {#readme_workshop}
 
-In an upcoming workshop (March 4th, 2021), we will be discussing metadata and documentation for data-driven projects. This workshop will delve more into the **Describe** process at all steps. (See [here](https://datalab.ucdavis.edu/eventscalendar/readme-write-me/) for more information.)
+DataLab's [README, Write Me!](https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/) workshop covers metadata and documentation for data-driven projects. It goes deeper into the **Describe** process at all steps.
