@@ -3,6 +3,8 @@ project:
   render:  # only render index.qmd and .qmd files in chapters/
     - "index.qmd"
     - "chapters/*.qmd"
+  resources:  # copy these files into the built site as-is
+    - "slides/*.pdf"
   execute-dir: project  # working directory is always root of project
   output-dir: "_build/"
 

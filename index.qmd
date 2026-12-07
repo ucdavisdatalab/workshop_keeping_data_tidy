@@ -12,4 +12,6 @@ After this workshop, participants should be able to:
 
 This workshop introduces learners to best practices for data entry and organization for data-driven projects. With interactive, hands-on examples we’ll practice using data validation tools including filters, controlled vocabularies, and flags in Microsoft Excel. These skills are also applicable to working in Google Sheets, LibreOffice, and other spreadsheet software. At the end of the workshop, learners should be able to identify the best practices for designing a spreadsheet and entering data, compare different data formats, and be able to use spreadsheet software for basic data validation. This workshop is designed for learners who have basic familiarity with spreadsheet programs. No coding experience is required.  All participants will need a computer with Microsoft Excel 2016 or newer, and the latest version of Zoom.
 
+The slides from the 2021 workshop are [here](slides/2021_workshop_tidy-data_slides.pdf).
+
 ![](/images/quickmeme_iexcel.jpg){width=250px height=250px fig-alt="Meme of a young man in a sweater lounging on a desk next to old Microsoft computers, captioned: When it comes to data analysis, I Excel."}
