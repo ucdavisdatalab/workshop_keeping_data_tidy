@@ -24,18 +24,22 @@ Demo dataset: [2021_workshop-tidy-data_demo_woc-congress_clean.xlsx](https://raw
 Try the following in the demo dataset:
 
 *Data-type, Range and Format* validation:
+
 * You can format the cells to force them to contain a specific data type. Right click on a cell (or column) and select format cells. To constrain to numeric values, select "Numeric." For values that should have a certain number of digits (like a year, or if you want to add a leading zero), select Custom and edit the Type field to contain the number of zeroes corresponding to the number of desired digits (i.e., Type would be 0000 for a 4-digit year).
 * You can also use the data validation tool under the Data ribbon to constrain to a data-type. Using the numeric type as an example, under Data Validation-Settings select to allow a 'Whole number' between a known minimum and maximum range will help prevent typos and incorrect entries. You can add an "input message" to help those entering the data remember what should go into the cell (such as "this entry should be a 4-digit year"), and an error alert (such as "this entry does not match the cell parameters for a 4-digit year") to alert when errors are entered.
 
 *Consistency* validation:
+
 * You can also use data validation such that the entry in one cell depends on that of another. For example, Year Term Began should always be prior (or smaller numerically) than Year Term Ended. Under Data Validation-Settings select to allow 'Custom' and enter a formula where the column for Began is less than the column for Ended (=F1<G1).
 * You can use the Data Validation "Circle Invalid Data" setting to help you quickly identify the pre-entered errors in a dataset, but note that it may also flag your headers, in which case it's helpful to remove the data validation for those respective rows.
 
 *Code* validation:
+
 * The "Filter" tool under the Data ribbon is a helpful tool for inspecting the levels of a variable. Highlight the header row and select filter to see a dropdown of the unique entries within each column. This can be helpful for identifying misspellings or typos, particularly in small datasets.
 * A robust approach is to develop a data dictionary with a restricted vocabulary list that you can use with Excel's data validation tools. A quick way to do this is to create a new tab that contains lists for all the levels of your variables. Once created, highlight the column of interest in the spreadsheet and select to allow a "list" on the Data Validation-Settings. In the Source field, highlight the list (excluding the header) on your dictionary tab. Add input messages and error alerts as appropraite to help those performing your data entry.
 
 *Conditional Formatting*:
+
 * You can also create rules using Conditional Fomatting, under the Styles group on the Home tab, to quickly highlight all appearances of a specific string within cells. To implement, create a new rule to "format only cells with specific text" "containing" and enter your string of interest.
 
 ### Practice!
