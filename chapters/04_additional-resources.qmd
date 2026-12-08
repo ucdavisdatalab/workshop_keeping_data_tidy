@@ -1,0 +1,25 @@
+# Additional Resources {#resources}
+
+## DataLab Workshops
+
+* Reproducible Research (covers version control with Git)
+  * [Workshop reader](https://ucdavisdatalab.github.io/workshop_reproducible_research/chapters/index.html)
+  * Past recording: [Introduction to Git for Version Control, 2019 (video)](https://www.youtube.com/watch?v=1SiZTRP6hEc)
+
+* Introduction to SQL for Querying Databases
+  * [Workshop reader](https://ucdavisdatalab.github.io/workshop_intro_to_sql/)
+
+* README, Write Me! (data documentation and metadata)
+  * [Workshop reader](https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/)
+
+## More Information on Best Practices
+
+* [Data Best Practices Primer | DataONE](https://repository.oceanbestpractices.org/handle/11329/502)
+
+* [Spreadsheet Best Practices | Data Carpentry](https://datacarpentry.github.io/spreadsheets-socialsci/)
+
+## Data Sources
+
+The data used in the examples was downloaded and modified from Data.world's "Black History Month Week 3: Women in Black History" dataset, accessed on 2021-01-24. That dataset is no longer online, since data.world shut down its open data community in 2026.
+
+For more information about women of color in the U.S. Congress, see [this Rutgers University factsheet](https://cawp.rutgers.edu/fact-sheets-women-color).
