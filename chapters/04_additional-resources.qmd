@@ -2,21 +2,24 @@
 
 ## DataLab Workshops
 
-* Reproducible Research (covers version control with Git)
-  * [Workshop reader](https://ucdavisdatalab.github.io/workshop_reproducible_research/chapters/index.html)
-  * Past recording: [Introduction to Git for Version Control, 2019 (video)](https://www.youtube.com/watch?v=1SiZTRP6hEc)
+*  [Research Computing Starter Pack][dl-rc] (covers version control with Git)
+    - [2019 recording](https://www.youtube.com/watch?v=1SiZTRP6hEc)
 
-* Introduction to SQL for Querying Databases
-  * [Workshop reader](https://ucdavisdatalab.github.io/workshop_intro_to_sql/)
+* [Introduction to SQL for Querying Databases][dl-sql]
 
-* README, Write Me! (data documentation and metadata)
-  * [Workshop reader](https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/)
+* [README, Write Me!][dl-readme] (data documentation and metadata)
+
+[dl-rc]: https://ucdavisdatalab.github.io/workshop_research_computing/chapters/version-control/
+[dl-sql]: https://ucdavisdatalab.github.io/workshop_intro_to_sql/
+[dl-readme]: https://ucdavisdatalab.github.io/workshop_how-to-data-documentation/
+
 
 ## More Information on Best Practices
 
 * [Data Best Practices Primer | DataONE](https://repository.oceanbestpractices.org/handle/11329/502)
 
 * [Spreadsheet Best Practices | Data Carpentry](https://datacarpentry.github.io/spreadsheets-socialsci/)
+
 
 ## Data Sources
 
